@@ -18,6 +18,3 @@ Explained above, but it dictates the file the program will read from and send.
 
 ### Approximate minutes remaining
 This approximates the minutes left before it's done with your script file. Because we use threading, this is update-able within the program.
-
-### The percentage bar
-This shows percent remaining. Also the threading thing, idk.](https://i.ibb.co/wLm1hBD/Screenshot-2021-06-25-000433.jpg)
